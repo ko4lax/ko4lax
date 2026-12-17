@@ -18,9 +18,13 @@
 
 ## 📚 Research Thesis
 
-**"The Impact of Emotional Design in Mobile Apps on User Experience and Brand Loyalty in Indonesia (Case Study: TikTok Shop)"**  
+**"Evaluasi Emotional Design Aplikasi dengan Pendekatan Mixed-Method menggunakan Metode PLS-SEM dan Framework Method (Studi Kasus: TikTok Shop)"**
 
-**Research model:** UX-Tips (13 dimensions) + SAM scale (Pleasure/Arousal/Dominance) → Brand Loyalty, grounded in Norman's 3-Level Emotional Design (visceral, behavioral, reflective). Mixed-methods sequential exploratory design — quantitative PLS-SEM (n ≥ 150) followed by qualitative thematic analysis (15–20 interviews). Six hypotheses test direct/mediated effects, hedonic vs pragmatic impact, and emotion profile differences across touchpoints (first impression, active use, post-use). 30+ citations across 6 thematic clusters; instrument finalized.
+**Final study, first author** with Sofia Umaroh, Department of Information Systems, ITENAS Bandung. Published in JISICS 1(4), September 2026 as *Users Judge Them Equal, but Loyalty Follows Emotion: A UX-Tips Instrument Validation and Pragmatic-Hedonic Comparison in Indonesia's Leading Social Commerce Application*.
+
+**Design:** mixed-methods, sequential exploratory. 193 active TikTok Shop users surveyed; the 13-dimension, 29-item UX-Tips instrument validated with a PLS-SEM measurement model in SmartPLS 4 (outer loadings 0.731 to 0.919, AVE 0.645 to 0.835), then pragmatic against hedonic UX with a Wilcoxon signed-rank test (5.49 vs 5.41, p = 0.034). Five interviews coded with the Framework Method, mapped across five touchpoints to Norman's three levels (visceral, behavioural, reflective).
+
+**Limits:** the pragmatic-hedonic difference is small and an equal-weight check gives p = 0.064, so it is reported as a tendency rather than a settled result. Loyalty was not measured quantitatively, so no path or mediation claims are made.
 
 ---
 
@@ -81,10 +85,10 @@
 ## 📫 How to reach me
 
 **Email:** hi@ko4lax.dev  
-**Koala dev:** [ko4lax.dev](https://ko4lax.dev)
+**Portfolio:** [nifnux.tech](https://www.nifnux.tech)
 
 ---
 
 ## ⚡ Fun fact
 
-I enjoy turning complex agent system problems into clean, minimal user interfaces. Also: I'm currently building [atelier](https://atelier.ko4lax.dev), an AI Creative Director that designs brands from a one-line brief.
+I enjoy turning complex agent system problems into clean, minimal user interfaces. Also: I'm building [atelier](https://github.com/ko4lax/atelier), an AI Creative Director that designs brands from a one-line brief.
