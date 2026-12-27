@@ -16,15 +16,9 @@
 
 ---
 
-## 📚 Research Thesis
+## Background
 
-**"Evaluasi Emotional Design Aplikasi dengan Pendekatan Mixed-Method menggunakan Metode PLS-SEM dan Framework Method (Studi Kasus: TikTok Shop)"**
-
-**Final study, first author** with Sofia Umaroh, Department of Information Systems, ITENAS Bandung. Published in JISICS 1(4), September 2026 as *Users Judge Them Equal, but Loyalty Follows Emotion: A UX-Tips Instrument Validation and Pragmatic-Hedonic Comparison in Indonesia's Leading Social Commerce Application*.
-
-**Design:** mixed-methods, sequential exploratory. 193 active TikTok Shop users surveyed; the 13-dimension, 29-item UX-Tips instrument validated with a PLS-SEM measurement model in SmartPLS 4 (outer loadings 0.731 to 0.919, AVE 0.645 to 0.835), then pragmatic against hedonic UX with a Wilcoxon signed-rank test (5.49 vs 5.41, p = 0.034). Five interviews coded with the Framework Method, mapped across five touchpoints to Norman's three levels (visceral, behavioural, reflective).
-
-**Limits:** the pragmatic-hedonic difference is small and an equal-weight check gives p = 0.064, so it is reported as a tendency rather than a settled result. Loyalty was not measured quantitatively, so no path or mediation claims are made.
+Information Systems background, Indonesia.
 
 ---
 
